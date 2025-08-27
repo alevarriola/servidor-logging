@@ -11,7 +11,7 @@ def create_app():
     # Registrar rutas
     app.register_blueprint(logs_bp)
 
-    # Ruta simple de prueba
+    # Ruta simple
     @app.route("/")
     def index():
         return {"message": "Servidor de Logging funcionando!"}

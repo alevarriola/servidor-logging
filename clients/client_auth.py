@@ -26,7 +26,7 @@ MESSAGES = [
 ]
 
 def generate_log():
-    """Genera un log random"""
+    '''Genera un log random'''
     log = {
         "timestamp": datetime.utcnow().isoformat(),
         "service": SERVICE_NAME,
@@ -36,7 +36,7 @@ def generate_log():
     return log
 
 def send_log(log):
-    """Envía un log al servidor"""
+    '''Envía un log al servidor'''
     headers = {
         "Authorization": f"Token {TOKEN}",
         "Content-Type": "application/json"
